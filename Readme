@@ -1,0 +1,5 @@
+Dears, 
+Note that in the code, there is a typo where it mixes the Precision and recall scores. 
+If you plan to use the files, make sure to swap the values. 
+
+The values reported in the paper are the correct ones.
